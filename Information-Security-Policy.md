@@ -22,12 +22,17 @@ f) Visitor Policy and Procedures
 * Not Applicable
 
 g) Security Log Review Policies and Procedures
-1. Security alerts are to be set for systems that support them
-  a. MLab
-  b. Heroku
-  c. Github
-  d. COMPARITY Navigator _via_ Papertrail
-  e. COMPARITY Web _via_ Papertrail
+1. Security Alerts are set for systems that support them
+  
+     a. MLab
+  
+     b. Heroku
+  
+     c. Github
+  
+     d. COMPARITY Navigator _via_ Papertrail Filters
+  
+     e. COMPARITY Web _via_ Papertrail Filters
 2. System security logs should be reviewed weekly, regardless of the presence of alerts
 
 h) Third party risk management policies and procedures
