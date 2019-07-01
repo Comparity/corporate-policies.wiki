@@ -5,6 +5,10 @@ a) Hiring policies and practices and employment application
 
 b) User Account administration policy and procedures for all supported platforms where Scoped Systems and Data are processed and network/LAN access.
 * [Github Member Privileges](https://github.com/organizations/Comparity/settings/member_privileges)
+* [COMPARITY Website, Insurance Agent]()
+* [COMPARITY Website, Lender]()
+* [COMPARITY Website, Internal]()
+* [Heroku]()
 
 c) Supporting documentation to indicate completion of User Entitlement reviews
 * Not Applicable
