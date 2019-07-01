@@ -12,24 +12,32 @@ c) Supporting documentation to indicate completion of User Entitlement reviews
 d) Employee Non-disclosure agreement document
 * [COMPARITY Confidentiality Letter to Prospective Hires](https://drive.google.com/open?id=0B17yfpntezl2N1I5WTdOZzF4ZDQ)
 
-e) Information Security Incident Report policy and procedures, including all contract information
+e) Information Security Incident Report Policy and Procedures
 
 f) Visitor Policy and Procedures
 * Not Applicable
 
 g) Security Log Review Policies and Procedures
+1. Security alerts are to be set for systems that support them
+  a. MLab
+  b. Heroku
+  c. Github
+  d. COMPARITY Navigator _via_ Papertrail
+  e. COMPARITY Web _via_ Papertrail
+2. System security logs should be reviewed weekly, regardless of the presence of alerts
 
 h) Third party risk management policies and procedures
 * Not Applicable
 
-# Copy of internal or external information security audit report
+# Copy of Internal or External Information Security Audit Report
 
-# Information technology and security organization charts
+# Information Technology and Security Organization Charts
+* Not Applicable
 
 # Physical Security Policy and Procedures
 * Not Applicable
 
-# Third-party security reviews/assessments/penetration tests 
+# Third-party Security Reviews, Assessments, and Tests
 
 # Legal clauses and confidentiality templates for third parties
 * [COMPARITY Mutual NDA](https://drive.google.com/open?id=1rXgRyf0Jn_fT9Ht6BlCMCQ7HHT5DnjlI)
@@ -43,7 +51,7 @@ h) Third party risk management policies and procedures
 ## Process Owner
 Chief Technology Officer or Chief Information Security Officer
 
-# Network configuration diagrams for internal and external networks defined in scope
+# Configuration Diagrams for Internal and External Networks
 
 # System and Network Configuration Standards
 
