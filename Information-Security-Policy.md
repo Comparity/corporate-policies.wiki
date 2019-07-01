@@ -49,32 +49,31 @@ Chief Technology Officer or Chief Information Security Officer
 
 # System Backup Policy and Procedures
 ## Data
-Plans
-Schedule recurring backup
-Schedule 	Next run 	Strategy
-Every day 	Tue 2019-07-02 11:00:00 UTC 	mongodump
+[MLab Backup Schedule](https://www.mlab.com/clusters/rs-ds063015#backups)
 
-# Offsite storage policy and procedures
+# Offsite Storage Policy and Procedures
 
-# Vulnerability and threat management scan policy and procedures
+# Vulnerability and Threat Management Scan Policy and Procedures
 
-# Application security policy
+# Application Security Policy
 
-# Change control policy/procedures
+# Change Control Policy and Procedures
 
-# Problem management policy/procedures
+# Problem Management Policy and Procedures
 
-# Certification of proprietary encryption algorithms
+# Certification of Proprietary Encryption Algorithms
+* Not Applicable; COMPARITY uses non-proprietary encryption (Salsa20 & AES)
 
-# Internal vulnerability assessments of systems, applications, and networks
+# Internal Vulnerability Assessments of Systems, Applications, and Networks
 
-# Software development and lifecycle (SDLC) process document
+# Software Development and Lifecycle (SDLC) Process Document
+* [Atlassian Agile Coach Kanban Methodology](https://www.atlassian.com/agile/kanban)
 
-# Business continuity plan (BCP) and / or Disaster recovery plan
+# Business Continuity Plan (BCP) and / or Disaster Recovery Plan
 
-# Most recent BCP/DR test dates and results
+## Most Recent BCP/DR Test Dates and Results
 
-# Most recent SSAE16 audit report
+## Most Recent SSAE16 Audit Report
 
 # Privacy policies (internal, external, web)
 https://www.comparityins.com/privacy
