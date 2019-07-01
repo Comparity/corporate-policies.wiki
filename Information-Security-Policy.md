@@ -1,31 +1,35 @@
 # Personnel
 
 a) Hiring policies and practices and employment application
+* Not Applicable
 
 b) User Account administration policy and procedures for all supported platforms where Scoped Systems and Data are processed and network/LAN access.
+* [Github Member Privileges](https://github.com/organizations/Comparity/settings/member_privileges)
 
 c) Supporting documentation to indicate completion of User Entitlement reviews
+* Not Applicable
 
 d) Employee Non-disclosure agreement document
 
 e) Information Security Incident Report policy and procedures, including all contract information
 
 f) Copy of Visitor Policy and procedures
+* Not Applicable
 
 g) Security Log Review Policies and Procedures
 
-h) Copy of third party risk management policies and procedures"
+h) Copy of third party risk management policies and procedures
 
 # Copy of internal or external information security audit report
 
 # Information technology and security organization charts
-(including where Respondent information security resides and the composition of any information security steering committees).
 
 # Physical Security policy and procedures (building and/or restricted access)
 
 # Third-party security reviews/assessments/penetration tests 
 
 # Legal clauses and confidentiality templates for third parties
+* [COMPARITY Mutual NDA](https://drive.google.com/open?id=1rXgRyf0Jn_fT9Ht6BlCMCQ7HHT5DnjlI)
 
 # Topics covered in the security training program
 
