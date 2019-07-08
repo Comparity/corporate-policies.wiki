@@ -38,6 +38,27 @@ g) Security Log Review Policies and Procedures
 h) Third party risk management policies and procedures
 * Not Applicable
 
+# PII Protection Policy
+This is our policy for handling personally identifiable information (PII) including the process of expunging PII from our records after they are used (copied from private repository)
+
+## What data fields are considered PII?
+
+    * Name
+    * Social Security Number (SSN)
+    * Date of Birth (DoB)
+    * Driver's License Number (DLN)
+
+## What is done to protect PII?
+### Encryption
+
+We encrypt PII at rest and in transit using 256 bit encryption at rest and standard HTTPS (Secure Sockets Layer, a.k.a. SSL) in transit. This means these values are encrypted while they are in our database, when they are passed over the network, and must be unlocked by a person to be viewed in the browser.
+
+### Expungement
+
+We expunge PII from our records after use or within 30 days of acquisition. We would much rather re-request PII than keep it, if we need it again.
+
+PII expungement is triggered on the Comparity application server (i.e., https://www.comparityins.com) the moment a case status moves beyond statuses.Quotes_Requested. Once quotes are returned there is no need for PII.
+
 # Copy of Internal or External Information Security Audit Report
 
 # Information Technology and Security Organization Charts
