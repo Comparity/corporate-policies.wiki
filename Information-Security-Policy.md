@@ -4,6 +4,8 @@ a) Hiring policies and practices and employment application
 * [COMPARITY Employment Agreement](https://drive.google.com/open?id=0B17yfpntezl2VXRrYjlOTEhJSFU)
 
 b) User Account administration policy and procedures for all supported platforms where Scoped Systems and Data are processed and network/LAN access.
+Multi-factor Authentication is required to access third party services utilized by COMPARITY
+
 * [Github Member Privileges](https://github.com/organizations/Comparity/settings/member_privileges)
 * [COMPARITY Website, Insurance Agent]()
 * [COMPARITY Website, Lender]()
@@ -84,14 +86,24 @@ Chief Technology Officer or Chief Information Security Officer
 # Configuration Diagrams for Internal and External Networks
 
 # System and Network Configuration Standards
+[COMPARITY Services High Level Architecture](https://docs.google.com/drawings/d/1xkOoHi7oBAU9d3XVxbFc9DqkWZlTXpT8ncySkN1JGTA/edit) (private link)
 
 # System Backup Policy and Procedures
 ## Data
-[MLab Backup Schedule](https://www.mlab.com/clusters/rs-ds063015#backups)
+     Schedule 	Next run 	Strategy
+
+     Every day 	Tue 2019-07-09 11:00:00 UTC 	mongodump
 
 # Offsite Storage Policy and Procedures
+Data are stored as follows:
+* MLab: MongoDB of COMPARITY Cases
+
+* AWS: [S3 bucket of Case Files](https://s3.console.aws.amazon.com/s3/buckets/productioncasefiles/?region=eu-west-3&tab=permissions) (private link)
+
+See Also: PII Policy, above.
 
 # Vulnerability and Threat Management Scan Policy and Procedures
+* Source code is scanned using Snyk
 
 # Application Security Policy
 
