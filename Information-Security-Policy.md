@@ -35,13 +35,13 @@ g) Security Log Review Policies and Procedures
      d. COMPARITY Navigator _via_ Papertrail Filters
   
      e. COMPARITY Web _via_ Papertrail Filters
-2. System security logs should be reviewed weekly, regardless of the presence of alerts
+2. Review logs weekly, regardless of the presence of alerts
 
 h) Third party risk management policies and procedures
 * Covered by General Liability and Errors & Omissions insurance policies
 
 # PII Protection Policy
-This is our policy for handling personally identifiable information (PII) including the process of expunging PII from our records after they are used (copied from private repository)
+The following our policy for handling personally identifiable information (PII) including the process of expunging PII from our records after they are used
 
 ## What data fields are considered PII?
 
@@ -57,9 +57,7 @@ We encrypt PII at rest and in transit using 256 bit encryption at rest and stand
 
 ### Expungement
 
-We expunge PII from our records after use or within 30 days of acquisition. We would much rather re-request PII than keep it, if we need it again.
-
-PII expungement is triggered on the Comparity application server (i.e., https://www.comparityins.com) the moment a case status moves beyond statuses.Quotes_Requested. Once quotes are returned there is no need for PII.
+We expunge PII from our records after use or within 30 days of acquisition. PII expungement is triggered on the COMPARITY application server (i.e., https://www.comparityins.com) when a case status moves beyond statuses.Quotes_Requested. A monthly scan ensures all cases are expunged.
 
 # Copy of Internal or External Information Security Audit Report
 
@@ -80,8 +78,9 @@ PII expungement is triggered on the Comparity application server (i.e., https://
 3. System Access
 
 # Security Incident Handling and Reporting process
-## Process Owner
-Chief Technology Officer or Chief Information Security Officer
+* Report security incidents detected but not automatically logged and alerted directly to a Managing Partner
+     * Managing Partners are obliged to report incidents to one another
+* Employees and third parties can report security incidents to [COMPARITY Tech Team](mailto:tech-team@comparityins.com?subject=ATTN:COMPARITY%20Security%20Incident)
 
 # Configuration Diagrams for Internal and External Networks
 [COMPARITY Services High Level Architecture](https://docs.google.com/drawings/d/1xkOoHi7oBAU9d3XVxbFc9DqkWZlTXpT8ncySkN1JGTA/edit) (private link)
