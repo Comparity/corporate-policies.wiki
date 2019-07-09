@@ -38,7 +38,7 @@ g) Security Log Review Policies and Procedures
 2. System security logs should be reviewed weekly, regardless of the presence of alerts
 
 h) Third party risk management policies and procedures
-* Not Applicable
+* Covered by General Liability and Errors & Omissions insurance policies
 
 # PII Protection Policy
 This is our policy for handling personally identifiable information (PII) including the process of expunging PII from our records after they are used (copied from private repository)
@@ -84,9 +84,9 @@ PII expungement is triggered on the Comparity application server (i.e., https://
 Chief Technology Officer or Chief Information Security Officer
 
 # Configuration Diagrams for Internal and External Networks
+[COMPARITY Services High Level Architecture](https://docs.google.com/drawings/d/1xkOoHi7oBAU9d3XVxbFc9DqkWZlTXpT8ncySkN1JGTA/edit) (private link)
 
 # System and Network Configuration Standards
-[COMPARITY Services High Level Architecture](https://docs.google.com/drawings/d/1xkOoHi7oBAU9d3XVxbFc9DqkWZlTXpT8ncySkN1JGTA/edit) (private link)
 
 # System Backup Policy and Procedures
 ## Data
