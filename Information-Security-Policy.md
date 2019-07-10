@@ -120,6 +120,12 @@ See Also: PII Policy, above.
 * [Atlassian Agile Coach Kanban Methodology](https://www.atlassian.com/agile/kanban)
 
 # Business Continuity Plan (BCP) and / or Disaster Recovery Plan
+COMPARITY uses proven, state-of-the art services such as AWS and Heroku to provide software that is available 24-7-365. Our expectation is that a server is never offline. We use service alerts and monitors to report and respond to failures.
+
+COMPARITY utilizes other 3rd party services to gather and process information about an insurance application that may be independently affected:
+* LexisNexis Vehicle report [decisioning.lexisnexis.com](decisioning.lexisnexis.com)
+* LendingQB loan API
+* Zillow
 
 ## Fault Tolerance
 ### AWS
