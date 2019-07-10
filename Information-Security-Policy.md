@@ -121,6 +121,13 @@ See Also: PII Policy, above.
 
 # Business Continuity Plan (BCP) and / or Disaster Recovery Plan
 
+## Fault Tolerance
+### AWS
+Amazon Web Services (AWS) is used and provides a robust fault tolerance and availability platform.
+We are in AZ us-east
+### Heroku
+Heroku operates our server application infrastructure and provides a robust fault tolerance and availability platform. 
+
 ## Most Recent BCP/DR Test Dates and Results
 
 ## Most Recent SSAE16 Audit Report
