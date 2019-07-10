@@ -108,6 +108,8 @@ See Also: PII Policy, above.
 # Application Security Policy
 
 # Change Control Policy and Procedures
+AWS provides continuous monitoring of configuration changes
+Heroku provides continuous monitoring of configuration changes
 
 # Problem Management Policy and Procedures
 
