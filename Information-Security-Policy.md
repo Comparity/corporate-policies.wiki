@@ -54,11 +54,11 @@ The following our policy for handling personally identifiable information (PII) 
 ## What is done to protect PII?
 ### Encryption
 
-We encrypt PII at rest and in transit using 256 bit encryption at rest and standard HTTPS (Secure Sockets Layer, a.k.a. SSL) in transit. This means these values are encrypted while they are in our database, when they are passed over the network, and must be unlocked by a person to be viewed in the browser.
+Encrypt PII at rest and in transit using 256 bit encryption at rest and standard HTTPS (Secure Sockets Layer, a.k.a. SSL) in transit. Data are encrypted while they are in our database, when they are passed over the network, and encrypted data must be unlocked by a logged-in user.
 
 ### Expungement
 
-We expunge PII from our records after use or within 30 days of acquisition. PII expungement is triggered on the COMPARITY application server (i.e., https://www.comparityins.com) when a case status moves beyond statuses.Quotes_Requested. A monthly scan ensures all cases are expunged.
+Expunge all PII from our records after use. Internal algorithms regularly expunge PII based on certain Case properties. In addition, a scheduled routine processes all Cases for PII expungement.
 
 # Copy of Internal or External Information Security Audit Report
 
