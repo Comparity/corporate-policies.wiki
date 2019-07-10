@@ -79,7 +79,7 @@ We expunge PII from our records after use or within 30 days of acquisition. PII 
 3. System Access
 
 # Security Incident Handling and Reporting process
-* Report security incidents detected but not automatically logged and alerted directly to a Managing Partner
+* Report all security incidents you detect directly to a Managing Partner
      * Managing Partners are obliged to report incidents to one another
 * Employees and third parties can report security incidents to [COMPARITY Tech Team](mailto:tech-team@comparityins.com?subject=ATTN:COMPARITY%20Security%20Incident)
 
