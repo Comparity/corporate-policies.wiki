@@ -7,10 +7,11 @@ b) User Account administration policy and procedures for all supported platforms
 Multi-factor Authentication is required to access third party services utilized by COMPARITY
 
 * [Github Member Privileges](https://github.com/organizations/Comparity/settings/member_privileges)
-* [COMPARITY Website, Insurance Agent]()
-* [COMPARITY Website, Lender]()
-* [COMPARITY Website, Internal]()
-* [Heroku]()
+* COMPARITY Website - Users login with email address and password
+     * Insurance Agent
+     * Lender
+     * Internal
+* Heroku - Restricted to CTO Access + Github deployment integration
 
 c) Supporting documentation to indicate completion of User Entitlement reviews
 * Not Applicable
